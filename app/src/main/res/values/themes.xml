@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.CanalSectionV46" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">#0B3B66</item>
+        <item name="colorPrimaryVariant">#072847</item>
+        <item name="colorOnPrimary">#FFFFFF</item>
+        <item name="colorSecondary">#0D9488</item>
+        <item name="android:statusBarColor">#072847</item>
+      .chk.chk-active { color: #0F4C81; background: #EFF6FF; border-radius: 5px; padding: 2px 5px; }
+  .ctrl-frozen { opacity: 0.38 !important; pointer-events: none !important; filter: grayscale(65%); transition: opacity 0.15s; }
+  input:disabled, select:disabled { background: #F1F5F9 !important; color: #94A3B8 !important; opacity: 0.55; cursor: not-allowed; }
+
+.qty-excel-tbl { width:100%; border-collapse:collapse; background:#fff; font-size:12px; }
+.qty-excel-tbl th, .qty-excel-tbl td { border:1px solid #cbd5e1; padding:6px 8px; text-align:center; white-space:nowrap; }
+.qty-excel-tbl th { background:#f8fafc; color:#0f172a; font-weight:700; }
+.qty-excel-tbl tr.tot td { font-weight:700; background:#f1f5f9; color:#0f172a; }
+</style>
+</resources>
